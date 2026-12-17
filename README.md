@@ -1,6 +1,6 @@
-# 👋 MD Mehedi Hasan — Personal Portfolio
+# HASAN MD MEHEDI — Personal Portfolio
 
-Welcome to my personal portfolio website! I'm an aspiring **Python Backend Developer** based in Japan, passionate about software development, problem-solving, and continuous learning.
+Welcome to my personal portfolio website! I'm a **Full Stack Developer (Python / Django)** based in Yokohama, Japan.
 
 🌐 **Live Website:** [View My Portfolio](https://lipumehedi.github.io/mehedi-portfolio/)
 
@@ -10,45 +10,44 @@ Welcome to my personal portfolio website! I'm an aspiring **Python Backend Devel
 
 ---
 
-## 🚀 About This Project
+## About Me
 
-This is my responsive personal portfolio website, built using HTML, CSS, and JavaScript. It showcases my background, technical skills, projects, and experience as I continue developing my career in IT.
+I have lived in Japan for 8 years, including about 4 years of part-time work as a student and about 4 years in Japanese manufacturing companies as a machine operator and production management staff.
 
-The goal of this project is to present my work professionally and provide recruiters and developers with an easy way to explore my portfolio.
+I studied Computer Science & Engineering at Daffodil International University, Japanese at a language school in Japan (up to N2 level; JLPT N2 exam planned for July 2027), and Information Business at a vocational school in Tokyo. I am now studying Software Engineering (Full Stack + AI) at CodeBridge Japan.
 
-## ✨ Features
+## About This Project
 
-- Responsive design for desktop, tablet, and mobile devices
-- Personal introduction and About section
-- Technical skills overview
-- Project showcase with GitHub links
-- Experience and education sections
-- Contact information and email link
-- Mobile navigation menu
-- Dynamic footer year using JavaScript
+This is my responsive personal portfolio website, built with HTML, CSS, and JavaScript. It presents my background, technical skills, projects, education, and experience for recruiters and developers.
 
-## 🛠️ Technologies Used
+## Features
+
+- Dark navy modern design with animated hero section
+- Selected Work showcase with live demo links
+- Tech stack with category filters
+- Journey / education timeline
+- Fully responsive for desktop, tablet, and mobile
+- Contact section with GitHub and email links
+
+## Technologies Used
 
 - **HTML5** — website structure
-- **CSS3** — styling, layout, and responsive design
-- **JavaScript** — mobile navigation and dynamic footer year
+- **CSS3** — styling, layout, animations, and responsive design
+- **JavaScript** — interactions and filtering
 - **Git & GitHub** — version control and source code hosting
 - **GitHub Pages** — website deployment
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 mehedi-portfolio/
 ├── index.html
 ├── style.css
 ├── script.js
-├── mehedi.jpg
 └── README.md
 ```
 
-> Note: The image filename in your HTML should match the actual image filename in your project.
-
-## 💻 Run Locally
+## Run Locally
 
 1. Clone this repository:
 
@@ -64,32 +63,36 @@ mehedi-portfolio/
 
 3. Open `index.html` in your browser, or use the **Live Server** extension in VS Code.
 
-## 🌍 Deployment
+## Deployment
 
 This website is hosted using GitHub Pages.
 
 **Live URL:**  
 https://lipumehedi.github.io/mehedi-portfolio/
 
-To enable GitHub Pages, open your repository's **Settings → Pages**, select the `main` branch and `/(root)` folder, then save.
+## Featured Projects
 
-## 📌 Featured Projects
+### AutoStock — Automobile Parts Inventory System
+Django + PostgreSQL inventory system with stock IN/OUT, sales report, PDF report, AI chatbot, and security hardening. Deployed live on Render. Featured in CodeBridge Japan Batch 2 Student Showcase.
 
-Explore my other projects on my [GitHub profile](https://github.com/lipumehedi).
+- Live demo: https://autostock-5cgk.onrender.com (demo / demo1234)
+- GitHub: https://github.com/lipumehedi/AutoStock
 
-You can also add direct links here to individual repositories, such as Python practice, Django applications, and web development projects.
+### YouTube Clone
+Django video-sharing web application in development.
+- GitHub: https://github.com/lipumehedi/Youtube_Clone
 
-## 🎯 Current Learning Goals
+### Lipu Photography
+Client-service photography website (Django) — in development.
 
-- Strengthening Python and Object-Oriented Programming skills
-- Building backend applications with Django
-- Practicing SQL and database management
-- Improving Git and GitHub workflows
-- Developing practical projects for my IT career in Japan
+## Current Learning Goals
 
-## 📬 Contact
+- Full stack development with Python and Django
+- PostgreSQL and database design
+- Git / GitHub workflow and deployment
+- JLPT N2 (exam July 2027)
 
-I'm interested in learning, collaborating, and exploring opportunities in software development.
+## Contact
 
 - **GitHub:** [lipumehedi](https://github.com/lipumehedi)
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/hasan-md-mehedi--/)
@@ -97,6 +100,4 @@ I'm interested in learning, collaborating, and exploring opportunities in softwa
 
 ---
 
-⭐ Thank you for visiting my portfolio!
-
-*Built with HTML, CSS, and JavaScript by MD Mehedi Hasan.*
+*Built with HTML, CSS, and JavaScript by HASAN MD MEHEDI.*
