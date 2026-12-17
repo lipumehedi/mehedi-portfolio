@@ -118,6 +118,25 @@
   }, {passive:true});
   go(0);
 
+  /* Machida Tour video: load the YouTube player only on tap.
+     Error 153 ("Video player configuration error") is triggered when the
+     embed sends no Referer, so the player must NOT use
+     referrerpolicy="no-referrer" or a sandbox attribute. */
+  var machidaPlay = document.getElementById('machidaPlay');
+  if (machidaPlay) {
+    machidaPlay.addEventListener('click', function(){
+      var frame = document.getElementById('machidaVideo');
+      var player = document.createElement('iframe');
+      player.src = 'https://www.youtube-nocookie.com/embed/6NAeIicCLUA?autoplay=1&rel=0';
+      player.title = 'Experience the Heart of Japanese Culture in Tokyo: The Machida Tour';
+      player.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      player.referrerPolicy = 'strict-origin-when-cross-origin';
+      player.allowFullscreen = true;
+      frame.textContent = '';
+      frame.appendChild(player);
+    });
+  }
+
   /* copy demo login */
   var copyBtn = document.getElementById('copyDemo');
   copyBtn.addEventListener('click', function(){
