@@ -137,15 +137,6 @@
     });
   }
 
-  /* copy demo login */
-  var copyBtn = document.getElementById('copyDemo');
-  copyBtn.addEventListener('click', function(){
-    var text = 'demo / demo1234';
-    function done(){ copyBtn.textContent = 'Copied ✓'; setTimeout(function(){ copyBtn.textContent = 'Copy login'; }, 1800); }
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(text).then(done, done);
-    } else { done(); }
-  });
 
   /* stack filter */
   var filterBtns = document.querySelectorAll('#filters button');

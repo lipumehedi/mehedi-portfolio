@@ -75,7 +75,7 @@ https://lipumehedi.github.io/mehedi-portfolio/
 ### AutoStock — Automobile Parts Inventory System
 Django + PostgreSQL inventory system with stock IN/OUT, sales report, PDF report, AI chatbot, and security hardening. Deployed live on Render. Featured in CodeBridge Japan Batch 2 Student Showcase.
 
-- Live demo: https://autostock-5cgk.onrender.com (demo / demo1234)
+- Live demo: https://autostock-5cgk.onrender.com
 - GitHub: https://github.com/lipumehedi/AutoStock
 
 ### YouTube Clone
